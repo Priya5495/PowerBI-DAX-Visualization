@@ -89,15 +89,6 @@ This project helps analyze:
 - Sales distribution across cities and states.
 - Order volume across geographical regions.
 
-## 📷 Project Screenshots
-
-Screenshots of DAX formulas, individual visualizations, and the final dashboard will be added here.
-
-## 📁 Project Deliverables
-
-- Power BI report (.pbix)
-- Project documentation (PDF)
-- Dashboard screenshots
 
 ## 🎓 Learning Outcomes
 
